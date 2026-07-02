@@ -32,6 +32,8 @@ g++ -O2 -o graph_coloring graph_coloring.cpp
 ./graph_coloring
 ```
 
+An .exe version is also located in the repo.
+
 The program prompts for a filename:
 
 ```
@@ -81,6 +83,3 @@ This describes an undirected-style adjacency matrix on vertices `0..3` and asks 
 - The adjacency matrix is read assuming an undirected or at least symmetric relationship isn't strictly required by the code — `provjera` only checks outgoing entries `graf[v][i]`, so if your input matrix is asymmetric, only that direction will be enforced.
 - The program only answers the yes/no decision question (does a valid coloring exist) — it doesn't print out the actual color assignment found.
 
-## License
-
-Feel free to use, modify, and distribute this project. Consider adding an explicit license file (e.g. MIT) if you plan to share it publicly.
